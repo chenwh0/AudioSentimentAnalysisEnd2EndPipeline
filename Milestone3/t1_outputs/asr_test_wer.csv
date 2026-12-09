@@ -1,0 +1,5 @@
+ASR model,Test Corpus WER
+whisper-tiny-onnx,0.14155944415851776
+avent-iq-whisper,0.20959855892949047
+whisper-tiny,0.2618630983015955
+s2t-small-librispeech,0.679233144621719
