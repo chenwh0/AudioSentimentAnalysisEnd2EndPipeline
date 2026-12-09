@@ -1,0 +1,21 @@
+Sentiment model,ASR variant,Optimal t,Balanced accuracy,Correct predictions,Incorrect predictions
+cardiffnlp,pseudo_gold,0.8,0.6175354371050684,349,151
+cardiffnlp,whisper_tiny,0.6,0.5962858926342073,356,144
+cardiffnlp,libris_small,0.65,0.6291666666666667,360,140
+cardiffnlp,avent_iq,0.65,0.6023809523809524,350,150
+cardiffnlp,whisper-tiny-onnx,0.7,0.5904761904761905,360,140
+tabularisai,pseudo_gold,0.85,0.5427083333333333,180,320
+tabularisai,whisper_tiny,0.5,0.563889249967503,157,343
+tabularisai,libris_small,0.7,0.520131874298541,176,324
+tabularisai,avent_iq,0.6,0.5831228956228955,176,324
+tabularisai,whisper-tiny-onnx,0.8,0.5475942879426566,157,343
+siebert,pseudo_gold,0.05,0.5,195,305
+siebert,whisper_tiny,0.05,0.5,185,315
+siebert,libris_small,0.05,0.5,181,319
+siebert,avent_iq,0.05,0.5,184,316
+siebert,whisper-tiny-onnx,0.05,0.5,180,320
+distilbert,pseudo_gold,0.05,0.5,279,221
+distilbert,whisper_tiny,0.05,0.5,277,223
+distilbert,libris_small,0.05,0.5,267,233
+distilbert,avent_iq,0.05,0.5,274,226
+distilbert,whisper-tiny-onnx,0.05,0.5,262,238
